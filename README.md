@@ -8,9 +8,11 @@ This repository holds only the app file, under [Releases](https://github.com/SaN
 
 ## Install
 
-1. On an Android phone (8.0 or later), download the `.apk` file. It is 367 MB, so use Wi-Fi.
-2. Open it. If the phone asks, allow your browser to install apps.
-3. Tap Install.
+1. On an Android phone (8.0 or later), download the `.zip`. It is 367 MB, so use Wi-Fi.
+2. Open it in your Files app, tap Extract, then tap Knellborn.
+3. If the phone asks, allow the install this once.
+
+If the zip will not open, take the `.apk` instead.
 
 There is no iPhone version yet.
 
